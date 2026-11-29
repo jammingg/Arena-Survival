@@ -42,5 +42,8 @@ public class PlayerMotor : MonoBehaviour
         return Physics.CheckSphere(groundCheck.position, groundCheckRadius, groundLayer, QueryTriggerInteraction.Ignore);
     }
 
-
+    public void Stop()
+    {
+        _rb.linearVelocity = Vector3.zero;
+    }
 }

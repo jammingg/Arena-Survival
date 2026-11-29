@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13fc2dea20273a942815b5a1d709842d, type: 3}
+  m_Name: DefaultEnemySpawnerData
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySpawnerData
+  _enemyTypes:
+  - {fileID: 11400000, guid: 05890fcf5151db4459af3559d74858e2, type: 2}
+  - {fileID: 11400000, guid: b9dcec521bea8df43a503d89a194eaa5, type: 2}
+  - {fileID: 11400000, guid: c03b80b86d7524b49809e5fa56ca2419, type: 2}
+  _minEnemyCount: 10
+  _maxEnemyCount: 15
+  _spawnRadius: 30
+  _minDistanceFromPlayer: 5
+  _noiseScale: 0.1
+  _noiseThreshold: 0.6

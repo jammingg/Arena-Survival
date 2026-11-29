@@ -12,11 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2829c1114a8737745acd8ac4bde00983, type: 3}
   m_Name: BaseicEnemyData
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  enemyType: 0
-  maxHealth: 100
-  moveSpeed: 3
-  attackDamage: 10
-  attackRange: 1.5
-  attackCooldown: 2
-  detectionRange: 15
-  enemyPrefab: {fileID: 0}
+  _enemyMaterial: {fileID: 2100000, guid: 3b5176a0aaf77ee44b0baf70ec697892, type: 2}
+  _enemyType: 0
+  _maxHealth: 100
+  _moveSpeed: 3
+  _attackDamage: 10
+  _attackRange: 1.5
+  _attackCooldown: 2
+  _detectionRange: 15
+  _enemyPrefab: {fileID: 3555544029867861894, guid: e0826fe4b06f2e848890f42dea8ca02f, type: 3}

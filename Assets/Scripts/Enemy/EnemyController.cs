@@ -6,6 +6,7 @@ using UnityEngine;
 [RequireComponent (typeof(EnemyCombat))]
 public class EnemyController : MonoBehaviour
 {
+    [SerializeField] private Renderer _renderer;
     private EnemyData _data;
     private StateMachine _stateMachine;
     private EnemyMotor _motor;
@@ -72,7 +73,9 @@ public class EnemyController : MonoBehaviour
         _health.Initialize(data.MaxHealth);
         _combat.Initialize(data);
 
+        _renderer.sharedMaterial = data.EnemyMaterial;
         _stateMachine.ChangeState(IdleState);
+        
     }
 
     private void Update()
