@@ -1,3 +1,7 @@
+GitHub: 
+https://github.com/jammingg/Arena-Survival
+
+
 Arena Survival is a simple first-person 3D action game. The player must defeat all procedurally generated enemies while surviving their attacks and avoiding falling off the arena.
 
 Controls
